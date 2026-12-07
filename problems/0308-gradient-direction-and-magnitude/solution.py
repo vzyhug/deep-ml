@@ -1,16 +1,16 @@
-import numpy as np
+import torch
 
 def gradient_direction_magnitude(gradient: list) -> dict:
-    grad_arr = np.array(gradient)
-    magnitude = np.linalg.norm(grad_arr)
+    grad_ts = torch.tensor(gradient,dtype=torch.float64)
+    magnitude = torch.norm(grad_ts)
     if magnitude==0:
-        direction=np.zeros_like(grad_arr)
-        descent_direction=np.zeros_like(grad_arr)
+        direc=torch.zeros_like(grad_ts)
+        des_direc = torch.zeros_like(grad_ts)
     else:
-        direction =grad_arr/magnitude
-        descent_direction = -direction
-    return {
+        direc= grad_ts/magnitude
+        des_direc=-direc
+    return{
         'magnitude':magnitude,
-        'direction':direction.tolist(),
-        'descent_direction':descent_direction.tolist()
+        'direction': direc,
+        'descent_direction': des_direc
     }
