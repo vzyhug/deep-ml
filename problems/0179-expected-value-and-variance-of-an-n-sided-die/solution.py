@@ -1,6 +1,8 @@
+import torch
+
 def dice_statistics(n: int) -> tuple[float, float]:
     """
-    Compute the expected value and variance of a fair n-sided die roll.
+    Compute the expected value and variance of a fair n-sided die roll using PyTorch.
 
     Args:
         n (int): Number of sides of the die
