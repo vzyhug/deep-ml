@@ -1,26 +1,16 @@
-def empirical_pmf(samples):
-    """
-    Given an iterable of integer samples, return a list of (value, probability)
-    pairs sorted by value ascending.
-    """
-    # TODO: Implement the function
-    total_samples = len(samples)
+import torch
+
+def empirical_pmf(samples: torch.Tensor) -> list:
+    if not torch.is_tensor(samples):
+        samples = torch.tensor(list(samples), dtype=torch.long)
+
+    total_samples = samples.numel()
     if total_samples == 0:
         return []
-    else:
-        # Count occurrences of each unique value
-        counts = {}
-        for sample in samples:
-            if sample in counts:
-                counts[sample] += 1
-            else:
-                counts[sample] = 1
 
-        # Calculate probabilities and create the list of (value, probability) pairs
-        pmf = [(value, count / total_samples) for value, count in counts.items()]
+    # torch.unique mặc định tự động sắp xếp giá trị tăng dần (sorted=True)
+    values, counts = torch.unique(samples, return_counts=True)
+    probs = counts.float() / total_samples
 
-        # Sort by value ascending
-        pmf.sort(key=lambda x: x[0])
-
-        return pmf
-    
+    # Trả về list các tuple (int, float) giống hệt phiên bản Python thuần
+    return list(zip(values.tolist(), probs.tolist()))

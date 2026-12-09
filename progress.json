@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T10:55:06.367Z",
+  "generated_at": "2026-12-09T10:57:09.889Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -226,9 +226,9 @@
       "url": "https://www.deep-ml.com/problems/184",
       "path": "problems/0184-empirical-probability-mass-function-pmf",
       "first_solved_at": "2026-12-09T10:55:04.001Z",
-      "last_pushed_at": "2026-12-09T10:55:04.001Z",
+      "last_pushed_at": "2026-12-09T10:57:07.141Z",
       "language": "python",
-      "lines": 26
+      "lines": 16
     }
   }
 }
