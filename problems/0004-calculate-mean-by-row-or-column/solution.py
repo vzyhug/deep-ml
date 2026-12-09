@@ -1,8 +1,11 @@
-import numpy as np
-def calculate_matrix_mean(matrix: list[list[float]], mode: str) -> list[float]:
-    means = []
+import torch
+
+def calculate_matrix_mean(matrix, mode: str) -> torch.Tensor:
+    tensor_matrix = torch.as_tensor(matrix, dtype=torch.float32)
+
     if mode == 'column':
-        means = np.mean(matrix, axis=0)
-    if mode =='row':
-        means = np.mean(matrix,axis=1)
-    return means
+        return torch.mean(tensor_matrix, dim=0)
+    elif mode == 'row':
+        return torch.mean(tensor_matrix, dim=1)
+    else:
+        return torch.tensor([], dtype=torch.float32)
