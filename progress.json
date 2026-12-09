@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T10:35:47.657Z",
+  "generated_at": "2026-12-09T10:46:24.018Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -203,6 +203,19 @@
       "last_pushed_at": "2026-12-09T10:35:45.875Z",
       "language": "python",
       "lines": 38
+    },
+    "problem:179": {
+      "kind": "problem",
+      "id": "179",
+      "title": "Expected Value and Variance of an n-Sided Die",
+      "difficulty": "easy",
+      "category": "Probability",
+      "url": "https://www.deep-ml.com/problems/179",
+      "path": "problems/0179-expected-value-and-variance-of-an-n-sided-die",
+      "first_solved_at": "2026-12-09T10:46:21.873Z",
+      "last_pushed_at": "2026-12-09T10:46:21.873Z",
+      "language": "python",
+      "lines": 15
     }
   }
 }

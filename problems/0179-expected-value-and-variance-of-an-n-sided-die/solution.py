@@ -1,0 +1,15 @@
+def dice_statistics(n: int) -> tuple[float, float]:
+    """
+    Compute the expected value and variance of a fair n-sided die roll.
+
+    Args:
+        n (int): Number of sides of the die
+
+    Returns:
+        tuple: (expected_value, variance)
+    """
+    # Your code here
+    Ex = (n+1)/2
+    Expow2 = ((n+1)*(2*n+1))/6
+    Varx = Expow2-(Ex**2)
+    return Ex,Varx
