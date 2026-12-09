@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T10:04:11.879Z",
+  "generated_at": "2026-12-09T10:35:47.657Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -200,9 +200,9 @@
       "url": "https://www.deep-ml.com/problems/78",
       "path": "problems/0078-descriptive-statistics-calculator",
       "first_solved_at": "2026-12-09T10:04:10.184Z",
-      "last_pushed_at": "2026-12-09T10:04:10.184Z",
+      "last_pushed_at": "2026-12-09T10:35:45.875Z",
       "language": "python",
-      "lines": 41
+      "lines": 38
     }
   }
 }
