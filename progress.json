@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T12:21:42.856Z",
+  "generated_at": "2026-12-13T13:43:39.036Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -275,6 +275,17 @@
       "path": "math/0155-the-fourier-transform-and-the-convolution-theorem",
       "first_solved_at": "2026-12-13T12:21:39.874Z",
       "last_pushed_at": "2026-12-13T12:21:39.874Z"
+    },
+    "math:566": {
+      "kind": "math",
+      "id": "566",
+      "title": "Sampling and Aliasing: Why You Blur Before You Downsample",
+      "difficulty": "medium",
+      "category": "Computer Vision",
+      "url": "https://www.deep-ml.com/math-problems/566",
+      "path": "math/0566-sampling-and-aliasing-why-you-blur-before-you-downsample",
+      "first_solved_at": "2026-12-13T13:43:30.130Z",
+      "last_pushed_at": "2026-12-13T13:43:30.130Z"
     }
   }
 }
