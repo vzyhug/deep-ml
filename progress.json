@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T11:29:45.694Z",
+  "generated_at": "2026-12-13T12:21:42.856Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -264,6 +264,17 @@
       "path": "math/0012-inverse-and-rank",
       "first_solved_at": "2026-12-09T11:29:43.666Z",
       "last_pushed_at": "2026-12-09T11:29:43.666Z"
+    },
+    "math:155": {
+      "kind": "math",
+      "id": "155",
+      "title": "The Fourier Transform and the Convolution Theorem",
+      "difficulty": "medium",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/155",
+      "path": "math/0155-the-fourier-transform-and-the-convolution-theorem",
+      "first_solved_at": "2026-12-13T12:21:39.874Z",
+      "last_pushed_at": "2026-12-13T12:21:39.874Z"
     }
   }
 }
